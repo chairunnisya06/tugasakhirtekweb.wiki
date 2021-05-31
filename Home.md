@@ -25,4 +25,4 @@ Roadmap untuk membuat projek aplikasi web
 ps: roadmap ini dapat berubah sewaktu waktu atau pengerjaan bisa jadi melenceng dari roadmap
 
 
-
+![tekweb roadmap](https://user-images.githubusercontent.com/81211836/120144681-3a768380-c197-11eb-8429-30d079fa719e.png)

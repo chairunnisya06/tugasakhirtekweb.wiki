@@ -1,1 +1,2 @@
-untuk minggu ketiga ini saya masih memantapkan dibagian design, saya belum memulai scripting namun sudah ada bayangan gimana saya akan memulai kodingan saya. link tautan github saya belum ada isi, dikarenakan masih sedikit bingung, namun untuk scriptingnya sudah ada gambaran dan sudah terlintas ingin scripting seperti apa.
+untuk minggu ketiga saya baru sampai login dan masih eror
+![image](https://user-images.githubusercontent.com/81211836/121768845-4b1ee600-cb15-11eb-8cea-c2f91496ceda.png)

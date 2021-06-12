@@ -1,0 +1,1 @@
+untuk minggu ketiga ini saya masih memantapkan dibagian design, saya belum memulai scripting namun sudah ada bayangan gimana saya akan memulai kodingan saya. 

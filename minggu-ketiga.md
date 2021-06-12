@@ -1,1 +1,1 @@
-untuk minggu ketiga ini saya masih memantapkan dibagian design, saya belum memulai scripting namun sudah ada bayangan gimana saya akan memulai kodingan saya. 
+untuk minggu ketiga ini saya masih memantapkan dibagian design, saya belum memulai scripting namun sudah ada bayangan gimana saya akan memulai kodingan saya. link tautan github saya belum ada isi, dikarenakan masih sedikit bingung, namun untuk scriptingnya sudah ada gambaran dan sudah terlintas ingin scripting seperti apa.
